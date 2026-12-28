@@ -25,14 +25,18 @@ How the pages here are written so that search engines and AI assistants can find
 
 ## What people type
 
-| Arabic | English |
-|---|---|
-| قصص الأنبياء ابن كثير | stories of the prophets |
-| البداية والنهاية لابن كثير مسموع | ibn kathir stories of the prophets |
-| قصة سيدنا ادريس | prophet idris story |
-| قصة اصحاب الكهف | people of the cave story |
+Average monthly Google searches, rounded, read from DataForSEO Labs on 28 December 2026. Arabic is Saudi Arabia, Egypt and the UAE together. English is the US and the UK together.
 
-These come from search suggestions read on 28 December 2026. They are not search volumes. Do not target «ابن كثير» alone: many of those searches are about the reciter Ibn Kathir al-Makki.
+| Arabic | Searches | English | Searches |
+|---|---|---|---|
+| قصص الانبياء | 41,100 | stories of the prophets | 2,900 |
+| البداية والنهاية | 7,200 | stories of the prophets ibn kathir | 800 |
+| قصة سيدنا نوح | 4,200 | noah in islam | 650 |
+| قصة سيدنا ادريس | 1,150 | people of the cave | 240 |
+| قصة اصحاب الكهف | 3,370 | | |
+| اول من خط بالقلم | 1,060 | | |
+
+Lead with the story phrase. Use «مسموع» only as a description: «كتاب مسموع» has about 250 searches a month, and there is no figure for «البداية والنهاية لابن كثير مسموع». Do not target «ابن كثير» alone: many of those searches are about the reciter Ibn Kathir al-Makki.
 
 ## What we leave out
 
