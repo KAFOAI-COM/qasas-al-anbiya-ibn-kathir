@@ -29,10 +29,10 @@ How the pages here are written so that search engines and AI assistants can find
 |---|---|
 | قصص الأنبياء ابن كثير | stories of the prophets |
 | البداية والنهاية لابن كثير مسموع | ibn kathir stories of the prophets |
-| قصة سيدنا إدريس | prophet idris story |
-| قصة أصحاب الكهف | people of the cave story |
+| قصة سيدنا ادريس | prophet idris story |
+| قصة اصحاب الكهف | people of the cave story |
 
-These come from search suggestions read on 28 December 2026. They are not search volumes.
+These come from search suggestions read on 28 December 2026. They are not search volumes. Do not target «ابن كثير» alone: many of those searches are about the reciter Ibn Kathir al-Makki.
 
 ## What we leave out
 
@@ -43,4 +43,5 @@ These come from search suggestions read on 28 December 2026. They are not search
 ## Limits
 
 - `robots.txt` in this folder has no effect on GitHub Pages project sites, because crawlers read it only at the root of the domain. Submit `sitemap.xml` in Search Console instead.
+- On 28 December 2026 the site address returned "404 not found", so nothing here can be found until GitHub Pages serves it.
 - None of this guarantees a ranking.
