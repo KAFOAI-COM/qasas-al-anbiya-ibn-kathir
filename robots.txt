@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/sitemap.xml
