@@ -1,8 +1,8 @@
 # قصص الأنبياء لابن كثير | Stories of the Prophets by Ibn Kathir
 
-**البداية والنهاية لابن كثير مسموع:** سلسلة صوتية لقصص الأنبياء بالعربية والإنجليزية من كتاب «البداية والنهاية» للإمام الحافظ ابن كثير الدمشقي (ت ٧٧٤هـ). تذكر كل حلقة الطبعة والجزء والصفحة، والآيات بتلاوة الشيخ محمود خليل الحصري.
+**البداية والنهاية لابن كثير مسموع:** سلسلة صوتية لقصص الأنبياء بالعربية والإنجليزية من كتاب «البداية والنهاية» للإمام الحافظ ابن كثير الدمشقي (ت ٧٧٤هـ). الآيات بتلاوة الشيخ محمود خليل الحصري.
 
-**An Arabic and English audio series** of the stories of the prophets (Qasas al-Anbiya), from *Al-Bidaya wa'l-Nihaya* by Ibn Kathir (d. 1373). Every episode names its edition, volume and page, and the verses are recited by Sheikh Mahmoud Khalil al-Husary.
+**An Arabic and English audio series** of the stories of the prophets (Qasas al-Anbiya), from *Al-Bidaya wa'l-Nihaya* by Ibn Kathir (d. 1373). The verses are recited by Sheikh Mahmoud Khalil al-Husary.
 
 ## استمع | Listen
 
@@ -46,7 +46,7 @@
 
 ## المصادر | Sources
 
-- **الكتاب / Book:** «البداية والنهاية» لابن كثير. Each episode names the publisher its text was taken from. Idris cites دار هجر, ed. Abdullah al-Turki, vol. 1, p. 233.
+- **الكتاب / Book:** «البداية والنهاية» لابن كثير. The edition the Idris episode was read from is being confirmed.
 - **نص القرآن / Quran text:** [Tanzil](https://tanzil.net), Uthmani script, CC BY 3.0, copied without change.
 - **التلاوة / Recitation:** الشيخ محمود خليل الحصري, a real recording. The narrator never recites the verses.
 - **الترجمة / Translation:** the English of the Quran is by Saheeh International. The English of Ibn Kathir's words is our own.
