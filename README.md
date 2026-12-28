@@ -1,6 +1,6 @@
 # قصص الأنبياء لابن كثير | Stories of the Prophets by Ibn Kathir
 
-**البداية والنهاية لابن كثير مسموع:** سلسلة صوتية لقصص الأنبياء بالعربية والإنجليزية من كتاب «البداية والنهاية» للإمام الحافظ ابن كثير الدمشقي (ت ٧٧٤هـ). الآيات بتلاوة الشيخ محمود خليل الحصري.
+**قصص الأنبياء لابن كثير من البداية والنهاية:** سلسلة صوتية بالعربية والإنجليزية من كتاب «البداية والنهاية» للإمام الحافظ ابن كثير الدمشقي (ت ٧٧٤هـ). الآيات بتلاوة الشيخ محمود خليل الحصري.
 
 **An Arabic and English audio series** of the stories of the prophets (Qasas al-Anbiya), from *Al-Bidaya wa'l-Nihaya* by Ibn Kathir (d. 1373). The verses are recited by Sheikh Mahmoud Khalil al-Husary.
 
