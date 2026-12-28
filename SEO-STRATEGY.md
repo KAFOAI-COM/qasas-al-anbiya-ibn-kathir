@@ -43,5 +43,5 @@ These come from search suggestions read on 28 December 2026. They are not search
 ## Limits
 
 - `robots.txt` in this folder has no effect on GitHub Pages project sites, because crawlers read it only at the root of the domain. Submit `sitemap.xml` in Search Console instead.
-- On 28 December 2026 the site address returned "404 not found", so nothing here can be found until GitHub Pages serves it.
+- Keep `google917200b5af8c47d2.html` and the verification tag in `index.html`. Google Search Console needs them to stay.
 - None of this guarantees a ranking.
