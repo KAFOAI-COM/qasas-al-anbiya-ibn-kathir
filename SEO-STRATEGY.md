@@ -14,7 +14,7 @@ How the pages here are written so that search engines and AI assistants can find
 
 ## Every episode has two pages
 
-`name.html` in Arabic and `en/name.html` in English. Add a page only when the video is public. Each page has:
+`name.html` in Arabic and `en/name.html` in English. Add a page only when the video is public. If only one language is public, publish that page alone, without `hreflang`, and add the link when the other language comes out. Each page has:
 
 1. A title that starts with the phrase people type: «قصة سيدنا ... عليه السلام» or "The Story of Prophet ...", then Ibn Kathir's name.
 2. A description of about 150 characters that says what the page answers.
