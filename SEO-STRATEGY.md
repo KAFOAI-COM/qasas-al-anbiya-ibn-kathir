@@ -10,18 +10,28 @@ How the pages here are written so that search engines and AI assistants can find
 - Quran text is copied from [Tanzil](https://tanzil.net) without change, credited and linked. Never type a verse from memory.
 - Every answer names who said it and how sure Ibn Kathir is. If he calls a report Isra'iliyyat or weak, say that first.
 - Answers waiting for a scholar's check stay off the site. For Idris: how he died, and whether he lived before Noah. For the People of the Cave: how many they were, and when they lived.
-- Do not publish the Dar Hijr digital text, the Saheeh International translation, full transcripts or recitation audio here without permission. Credit and link instead.
+- Do not publish the Dar Hijr digital text, any published Quran translation, full transcripts or recitation audio here without permission. Credit and link instead.
 
-## Every episode has two pages
+## Adding a video
 
-`name.html` in Arabic and `en/name.html` in English. Add a page only when the video is public. If only one language is public, publish that page alone, without `hreflang`, and add the link when the other language comes out. Each page has:
+The pages are built, not written by hand. Do not edit the HTML files.
+
+1. Add the video to `tools/videos.json`, under `films` or `shorts`, only once it is public. One film per story and language; other copies go under `left_out` with the reason.
+2. For a new story or language, add its text to `tools/content.py` and its verses to `tools/ayat.json`.
+3. Run `python3 tools/build.py`. It writes every page, `sitemap.xml` and the video table in the README.
+4. Run `python3 tools/check_videos.py`. It reads the channel as a signed-out visitor and reports videos that are listed but not public, and public but not listed.
+
+All videos come from [the stories channel](https://www.youtube.com/@qasasibnkathir). Do not link the older copies on other channels.
+
+## What each page has
+
+Arabic pages are at the top level (`name.html`); other languages are in `en/`, `fr/`, `es/`, `hi/`, `ms/` and `id/`. A story gets a page in a language once that language has a public film or Short. Each page has:
 
 1. A title that starts with the phrase people type: «قصة سيدنا ... عليه السلام» or "The Story of Prophet ...", then Ibn Kathir's name.
 2. A description of about 150 characters that says what the page answers.
-3. The video, then two to four real questions as headings, each answered in the first sentence and followed by its source.
-4. The verses with surah and ayah, the source of the episode, the translation credit and the AI-voice line.
-5. Canonical, `hreflang` links to the other language, and `VideoObject` data that matches the video.
-6. A link from both index pages, an entry in `sitemap.xml` and a row in the README, on the same day.
+3. The film, or a Short until the film is out, then real questions as headings, each answered in the first sentence and followed by its source.
+4. The Shorts in that language, the verses with surah and ayah, the source of the episode, the translation credit and the AI-voice line.
+5. Canonical, `hreflang` links to every other language of the page, and `VideoObject` data that matches the film.
 
 ## What people type
 

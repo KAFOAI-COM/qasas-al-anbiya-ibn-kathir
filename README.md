@@ -1,22 +1,20 @@
 # قصص الأنبياء لابن كثير | Stories of the Prophets by Ibn Kathir
 
-**قصص الأنبياء لابن كثير من البداية والنهاية:** سلسلة صوتية بالعربية والإنجليزية من كتاب «البداية والنهاية» للإمام الحافظ ابن كثير الدمشقي (ت ٧٧٤هـ). الآيات بتلاوة الشيخ محمود خليل الحصري.
+**قصص الأنبياء لابن كثير من البداية والنهاية:** سلسلة صوتية بالعربية وست لغات أخرى من كتاب «البداية والنهاية» للإمام الحافظ ابن كثير الدمشقي (ت ٧٧٤هـ).
 
-**An Arabic and English audio series** of the stories of the prophets (Qasas al-Anbiya), from *Al-Bidaya wa'l-Nihaya* by Ibn Kathir (d. 1373). The verses are recited by Sheikh Mahmoud Khalil al-Husary.
+**An audio series in Arabic, English, French, Spanish, Hindi, Malay and Indonesian** of the stories of the prophets (Qasas al-Anbiya), from *Al-Bidaya wa'l-Nihaya* by Ibn Kathir (d. 1373).
 
 ## استمع | Listen
 
-| | العربية | English |
-|---|---|---|
-| الموقع / Website | [قصص الأنبياء لابن كثير](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/) | [Stories of the Prophets by Ibn Kathir](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/en/) |
-| قائمة التشغيل، المجلد الأول / Playlist, Volume 1 | [يوتيوب](https://www.youtube.com/playlist?list=PLOC596sQp_I0) | [YouTube](https://www.youtube.com/playlist?list=PLX4Adovsj2mE) |
-| إدريس عليه السلام / Prophet Idris (Enoch) | [الحلقة](https://youtu.be/XRM6QK8wMr8) · [الصفحة](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/idris.html) | [Episode](https://youtu.be/rSxOUGg_57E) · [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/en/idris.html) |
-| نوح عليه السلام / Prophet Noah | [الحلقة](https://youtu.be/dEgycMaxPjY) · [الصفحة](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/nuh.html) | |
-| أصحاب الكهف / People of the Cave | [الحلقة](https://youtu.be/asrD_6-NErg) · [الصفحة](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/ashab-alkahf.html) | |
+القناة / Channel: [قصص الأنبياء لابن كثير](https://www.youtube.com/@qasasibnkathir) · الموقع / Website: [العربية](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/) · [English](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/en/) · [Français](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/fr/) · [Español](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/es/) · [हिन्दी](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/hi/) · [Bahasa Melayu](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/ms/) · [Bahasa Indonesia](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/id/)
 
-"Volume 1" is the volume of the audio series, not of the book.
-
-القناة / Channel: [Agentic AI](https://www.youtube.com/@LearnAgenticAI-Baz)
+<!-- videos -->
+| | العربية | English | Français | Español | हिन्दी | Bahasa Melayu | Bahasa Indonesia |
+|---|---|---|---|---|---|---|---|
+| [إدريس عليه السلام / Prophet Idris (Enoch)](https://www.youtube.com/playlist?list=PLFTSU6s9evwg) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/idris.html) · Shorts [1](https://www.youtube.com/shorts/nUAUaPmC44w) [2](https://www.youtube.com/shorts/JbK_qgEMMRM) [3](https://www.youtube.com/shorts/fXOeLqShLPI) [4](https://www.youtube.com/shorts/SIHtx9QGRAg) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/en/idris.html) · [Film](https://youtu.be/fPEPxZ8YVjc) · Shorts [1](https://www.youtube.com/shorts/rkb3Zs7IoWk) [2](https://www.youtube.com/shorts/Y3AHQDPB9Os) [3](https://www.youtube.com/shorts/T3jhJrgRqAo) [4](https://www.youtube.com/shorts/RSu5yKh-aPA) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/fr/idris.html) · [Film](https://youtu.be/ckX2-WEyr0c) · Shorts [1](https://www.youtube.com/shorts/T0Mi3Htzi5s) [2](https://www.youtube.com/shorts/ctPRsdZeKKY) [3](https://www.youtube.com/shorts/NUcGib1Nr8k) [4](https://www.youtube.com/shorts/7kc0uLdIIsA) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/es/idris.html) · [Film](https://youtu.be/ppc3eGAPtKg) · Shorts [1](https://www.youtube.com/shorts/zjAh3yP-IIA) [2](https://www.youtube.com/shorts/dmBQd6yrmzw) [3](https://www.youtube.com/shorts/I4Gm6o3Y7RI) [4](https://www.youtube.com/shorts/nbj8ktZCBQM) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/hi/idris.html) · [Film](https://youtu.be/lM4L636P-FA) · Shorts [1](https://www.youtube.com/shorts/23d3NFQZdaA) [2](https://www.youtube.com/shorts/jf1WMAr0zTw) [3](https://www.youtube.com/shorts/qa19U72lfLM) [4](https://www.youtube.com/shorts/lF7V4ioKPys) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/ms/idris.html) · [Film](https://youtu.be/XMV7iBThKHg) · Shorts [1](https://www.youtube.com/shorts/lq7-_htcsSY) [2](https://www.youtube.com/shorts/rwvbyIWyfSE) [3](https://www.youtube.com/shorts/g2uKbaAyCZ4) [4](https://www.youtube.com/shorts/YnNrUD0Jjyo) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/id/idris.html) · [Film](https://youtu.be/FZWKe-R9h8s) · Shorts [1](https://www.youtube.com/shorts/bl1TWU34b4k) [2](https://www.youtube.com/shorts/g2zxMhxnzNs) [3](https://www.youtube.com/shorts/JOiua5Tm9Xc) [4](https://www.youtube.com/shorts/oufQHQugVd0) |
+| [نوح عليه السلام / Prophet Noah](https://www.youtube.com/playlist?list=PLFmroYskAxXg) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/nuh.html) · [Film](https://youtu.be/gPjaC6N1myA) · Shorts [1](https://www.youtube.com/shorts/k-E55S55FBY) [2](https://www.youtube.com/shorts/eRK0WDtAEgs) [3](https://www.youtube.com/shorts/9x70NYhZQAo) [4](https://www.youtube.com/shorts/vwcQY2yOa8o) [5](https://www.youtube.com/shorts/iX57sTHIggU) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/en/nuh.html) · Shorts [1](https://www.youtube.com/shorts/G-CNLjp3T1E) [2](https://www.youtube.com/shorts/P9PS4FhF27Y) [3](https://www.youtube.com/shorts/WJkAt5s2qt8) [4](https://www.youtube.com/shorts/VQ-Q8iPUA5g) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/fr/nuh.html) · Shorts [1](https://www.youtube.com/shorts/WBwcKUwI5Uc) [2](https://www.youtube.com/shorts/wkj7FT86w90) [3](https://www.youtube.com/shorts/OXPxmNRNUfo) [4](https://www.youtube.com/shorts/M3Lgpa-lw-U) [5](https://www.youtube.com/shorts/q50hjYSHQ4I) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/es/nuh.html) · Shorts [1](https://www.youtube.com/shorts/rE9k-0FUK64) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/hi/nuh.html) · Shorts [1](https://www.youtube.com/shorts/8E4yAFyAedQ) [2](https://www.youtube.com/shorts/WvPfb3LC7g0) [3](https://www.youtube.com/shorts/XFp6yCaToWs) [4](https://www.youtube.com/shorts/9scoi1PPEo8) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/ms/nuh.html) · Shorts [1](https://www.youtube.com/shorts/eHpqNfvlLpY) [2](https://www.youtube.com/shorts/KbPI6IpwMyE) [3](https://www.youtube.com/shorts/mTWCFEidduY) [4](https://www.youtube.com/shorts/61MYpKWXvQU) [5](https://www.youtube.com/shorts/NKXSOk5Egk8) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/id/nuh.html) · Shorts [1](https://www.youtube.com/shorts/7rv5mPEGy4I) [2](https://www.youtube.com/shorts/Ddp5O1RhwmA) [3](https://www.youtube.com/shorts/11gvz8vPnoc) |
+| [أصحاب الكهف / The People of the Cave](https://www.youtube.com/playlist?list=PLM2-ZMIzu8nQ) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/ashab-alkahf.html) · [Film](https://youtu.be/1EF-qpHDyl0) · Shorts [1](https://www.youtube.com/shorts/vMwaEx0RwrU) [2](https://www.youtube.com/shorts/ZMCUSaCH4ok) [3](https://www.youtube.com/shorts/BcKleaj0GOM) [4](https://www.youtube.com/shorts/DFnsWC4f-iw) [5](https://www.youtube.com/shorts/j107x6X0ff0) | [Page](https://kafoai-com.github.io/qasas-al-anbiya-ibn-kathir/en/ashab-alkahf.html) · [Film](https://youtu.be/qo6HPS2J0xA) |  |  |  |  |  |
+<!-- /videos -->
 
 ## قصص السلسلة | Stories in the series
 
@@ -26,7 +24,7 @@
 2. آدم عليه السلام | Adam
 3. شيث عليه السلام | Seth
 4. إدريس عليه السلام | Idris (Enoch) ✅
-5. نوح عليه السلام | Noah ✅ (Arabic)
+5. نوح عليه السلام | Noah ✅
 6. هود عليه السلام | Hud
 7. صالح عليه السلام | Salih
 8. إبراهيم عليه السلام | Abraham
@@ -42,16 +40,16 @@
 18. يونس عليه السلام | Jonah
 19. زكريا ويحيى عليهما السلام | Zechariah and John
 20. عيسى عليه السلام | Jesus
-21. أصحاب الكهف | The People of the Cave ✅ (Arabic)
+21. أصحاب الكهف | The People of the Cave ✅
 22. أصحاب الأخدود | The People of the Trench
 23. سيدنا محمد ﷺ | Muhammad ﷺ
 
 ## المصادر | Sources
 
-- **الكتاب / Book:** «البداية والنهاية» لابن كثير. Noah: مطبعة كردستان العلمية, 1348 AH, volume 1, pages 100 to 120. People of the Cave: مطبعة السعادة, Cairo, volume 2, pages 113 to 117. The edition the Idris episode was read from is being confirmed.
+- **الكتاب / Book:** «البداية والنهاية» لابن كثير. Noah: مطبعة كردستان العلمية, 1348 AH, volume 1, pages 100 to 120. People of the Cave: مطبعة السعادة, Cairo, volume 2, pages 113 to 117. Idris: volume 1, pages 99 to 100 as numbered in the Shamela library copy.
 - **نص القرآن / Quran text:** [Tanzil](https://tanzil.net), Uthmani script, CC BY 3.0, copied without change.
-- **التلاوة / Recitation:** الشيخ محمود خليل الحصري, a real recording. The narrator never recites the verses.
-- **الترجمة / Translation:** the English of the Quran is by Saheeh International. The English of Ibn Kathir's words is our own.
+- **التلاوة / Recitation:** Noah and the People of the Cave: الشيخ محمود خليل الحصري, a real recording. Idris: Aaqib Azeez, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapter_19,_Maryam_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3), CC0.
+- **الترجمة / Translation:** Ibn Kathir's words are our own translation in every language. The Quran translation used in each video is named on its page.
 - **صوت الراوي / Narration:** مولّد بالذكاء الاصطناعي / AI-generated.
 
-Rules for adding an episode page: [SEO-STRATEGY.md](SEO-STRATEGY.md).
+Adding a video or a page: [SEO-STRATEGY.md](SEO-STRATEGY.md).

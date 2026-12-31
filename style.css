@@ -19,5 +19,6 @@ h3 { font-size:1.1rem; margin:1.4em 0 .2em; }
 ol { font-size:1.2rem; }
 ol li { margin:.35em 0; }
 .soon { color:#8fa3c8; }
-html[lang="en"] body { font-family:Georgia,"Times New Roman",serif; line-height:1.7; }
+html:not([lang="ar"]) body { font-family:Georgia,"Times New Roman",serif; line-height:1.7; }
 .ayah { font-family:"Amiri Quran","Amiri","Noto Naskh Arabic",serif; line-height:2.4; }
+.player.upright { aspect-ratio:9/16; max-width:320px; margin:0 auto; }
