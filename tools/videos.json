@@ -12,7 +12,7 @@
   {"story": "idris", "lang": "id", "id": "FZWKe-R9h8s", "title": "Ke Langit Keberapa Nabi Idris Diangkat? Kisah Lengkap Nabi Idris AS | Ibnu Katsir", "uploaded": "2026-12-31T17:16:00+00:00", "duration": "PT7M3S"},
   {"story": "nuh", "lang": "ar", "id": "gPjaC6N1myA", "title": "ماذا حدث لابن نوح؟ أسرار غرق القوم في الطوفان | قصة الأنبياء", "uploaded": "2026-12-31T13:29:55+00:00", "duration": "PT2H34M17S"},
   {"story": "yunus", "lang": "ar", "id": "nOuGQH3kK-M", "title": "قصة سيدنا يونس عليه السلام كاملة من كتاب ابن كثير | البداية والنهاية", "uploaded": "2027-01-02T03:35:22+00:00", "duration": "PT22M24S"},
-  {"story": "yunus", "lang": "en", "id": "il7YeZ0qLZQ", "title": "From Nineveh to the Sea: The Life of Prophet Yunus (AS)", "uploaded": "2027-01-02T03:45:01+00:00", "duration": "PT13M17S"},
+  {"story": "yunus", "lang": "en", "id": "2zFPm5YO0iY", "title": "The Secret of Prophet Yunus (AS) | What Really Happened in the Whale?", "uploaded": "2027-01-02T05:14:04+00:00", "duration": "PT13M58S"},
   {"story": "ashab-alkahf", "lang": "ar", "id": "1EF-qpHDyl0", "title": "قصة أصحاب الكهف من البداية والنهاية لابن كثير | كتاب مسموع", "uploaded": "2026-12-31T12:06:32+00:00", "duration": "PT37M57S"},
   {"story": "ashab-alkahf", "lang": "en", "id": "qo6HPS2J0xA", "title": "Why Did They Run? The Secret Journey of the Companions of the Cave", "uploaded": "2026-12-31T12:07:36+00:00", "duration": "PT39M45S"}
  ],
@@ -98,6 +98,7 @@
   {"story": "ashab-alkahf", "lang": "ar", "topic": "youths", "id": "j107x6X0ff0", "title": "كيف اجتمع فتية الكهف؟ | قصة أصحاب الكهف لابن كثير"}
  ],
  "left_out": {
+  "il7YeZ0qLZQ": "replaced by a corrected copy",
   "Fz5--m8KjV0": "trial copy of the Arabic film",
   "cA3N6Tdqn5A": "replaced by a corrected copy",
   "ewTdpeZaA1g": "replaced by a corrected copy",
