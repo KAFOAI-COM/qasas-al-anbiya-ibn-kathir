@@ -70,7 +70,7 @@ def tab(name):
 
 def main():
     data = json.loads((Path(__file__).parent / "videos.json").read_text(encoding="utf-8"))
-    listed = {v["id"] for v in data["films"] + data["shorts"]}
+    listed = {v["id"] for v in data["films"] + data.get("retold", []) + data["shorts"]}
     left_out = data["left_out"]
     public = {}
     for name in ("videos", "shorts", "streams"):
