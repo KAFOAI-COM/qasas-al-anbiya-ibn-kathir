@@ -19,6 +19,7 @@ VERIFY = '<meta name="google-site-verification" content="v9fUijLBt_KIkuDoVSIpeOV
 DATA = json.loads((ROOT / "tools/videos.json").read_text(encoding="utf-8"))
 AYAT = json.loads((ROOT / "tools/ayat.json").read_text(encoding="utf-8"))
 CHANNEL = DATA["channel"]
+FACEBOOK = DATA["facebook"]
 FILMS = {(f["story"], f["lang"]): f for f in DATA["films"]}
 RETOLD = {(f["story"], f["lang"]): f for f in DATA.get("retold", [])}  # a second film that retells the story
 LOCALE = {"ar": "ar_AR", "en": "en_US", "fr": "fr_FR", "es": "es_ES", "hi": "hi_IN", "ms": "ms_MY", "id": "id_ID"}
@@ -165,7 +166,7 @@ def story_page(story, lang):
     out += "".join(f"    <p>{s}</p>\n" for s in (p["source"] if film else p.get("source_no_film", p["source"])) + [ui["ai"]])
     return out + f"""  </section>
 
-  <footer><a href="./">{ui['all']}</a> · <a href="{CHANNEL}">{ui['channel']}</a></footer>
+  <footer><a href="./">{ui['all']}</a> · <a href="{CHANNEL}">{ui['channel']}</a> · <a href="{FACEBOOK}">Facebook</a></footer>
 </main>
 </body>
 </html>
@@ -207,7 +208,7 @@ def home_page(lang):
     out += f'\n  <section>\n    <h2>{h["faq_h"]}</h2>\n' + "".join(f"    <h3>{q}</h3>\n    <p>{a}</p>\n" for q, a in h["faq"])
     return out + f"""  </section>
 
-  <footer><a href="{CHANNEL}">{ui['channel']}</a></footer>
+  <footer><a href="{CHANNEL}">{ui['channel']}</a> · <a href="{FACEBOOK}">Facebook</a></footer>
 </main>
 </body>
 </html>
