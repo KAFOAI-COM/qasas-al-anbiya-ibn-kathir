@@ -19,7 +19,7 @@
   {"story": "yunus", "lang": "hi", "id": "vbvkg8WqLiQ", "title": "नीनवा से समुद्र तक: हज़रत यूनुस अलैहिस्सलाम की ज़िंदगी | नबियों के क़िस्से", "uploaded": "2027-01-02T07:21:05+00:00", "duration": "PT15M2S"},
   {"story": "yunus", "lang": "ms", "id": "g-lChyAT66s", "title": "Dari Ninawa ke Laut: Kisah Hidup Nabi Yunus Alaihissalam | Kisah Para Nabi", "uploaded": "2027-01-02T07:55:11+00:00", "duration": "PT17M26S"},
   {"story": "ashab-alkahf", "lang": "ar", "id": "JFSDdFgP3bE", "title": "قصة أصحاب الكهف كاملة: كم لبثوا وأين كهفهم؟ | ابن كثير", "uploaded": "2027-01-02T06:54:17+00:00", "duration": "PT29M45S"},
-  {"story": "ashab-alkahf", "lang": "en", "id": "qo6HPS2J0xA", "title": "Why Did They Run? The Secret Journey of the Companions of the Cave", "uploaded": "2026-12-31T12:07:36+00:00", "duration": "PT39M45S"}
+  {"story": "ashab-alkahf", "lang": "en", "id": "s_90l-lYdME", "title": "People of the Cave: How Long Did They Sleep? | Surah Al-Kahf Story", "uploaded": "2027-01-02T17:40:26+00:00", "duration": "PT34M51S"}
  ],
  "retold": [
   {"story": "nuh", "lang": "ar", "id": "c0xC2h80zeQ", "title": "من ركب السفينة؟ قصة نوح عليه السلام والطوفان | قصص الأنبياء", "uploaded": "2027-01-02T01:11:06+00:00", "duration": "PT17M40S"},
@@ -103,6 +103,7 @@
   {"story": "ashab-alkahf", "lang": "ar", "topic": "youths", "id": "j107x6X0ff0", "title": "كيف اجتمع فتية الكهف؟ | قصة أصحاب الكهف لابن كثير"}
  ],
  "left_out": {
+  "qo6HPS2J0xA": "replaced by s_90l-lYdME",
   "il7YeZ0qLZQ": "replaced by a corrected copy",
   "Fz5--m8KjV0": "trial copy of the Arabic film",
   "cA3N6Tdqn5A": "replaced by a corrected copy",

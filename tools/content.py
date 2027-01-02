@@ -269,10 +269,10 @@ PAGES["ashab-alkahf"] = {
       ("What does al-Raqim mean?", "Ibn Kathir does not settle its meaning. He reports that it is a record of their names, the name of the mountain, a valley or a village."),
       ("Are they the Seven Sleepers of Ephesus?", "That is the name used in Christian tradition for a similar story. This episode tells the story as Ibn Kathir gives it.")],
   qsrc=f'Summarised in our own words from the story of the People of the Cave in Al-Bidaya wa\'l-Nihaya, vol. 2, pp. 113 to 117 as numbered in the <a href="{SHAMELA}451">Shamela library copy</a>.',
-  chapters=[(158, "The cave and al-Raqim"), (545, "The cave and the movement of the sun"), (781, "Where the cave was"), (897, "Raised from their sleep"), (1634, "How long they remained"), (1748, "Full recitation of Surah al-Kahf, verses 9 to 26")],
-  refs=["Surah al-Kahf 18:9", "Surah al-Kahf 18:25 · recited in the episode by Sheikh Mahmoud Khalil al-Husary"],
+  chapters=[(56, "Why the story was revealed"), (118, "The cave and al-Raqim"), (188, "The youths and their people"), (467, "The cave and the movement of the sun"), (610, "Their dog at the threshold"), (685, "Where the cave was"), (796, "Raised from their sleep"), (1202, "How many they were"), (1485, "How long they remained"), (1595, "Full recitation of Surah al-Kahf, verses 9 to 26")],
+  refs=["Surah al-Kahf 18:9", "Surah al-Kahf 18:25 · recited in the episode by Aaqib Azeez"],
   source=["Ibn Kathir, <em>Al-Bidaya wa'l-Nihaya</em>, al-Sa'ada Press, Cairo, first edition, volume 2, Reports of Past Peoples, pages 113 to 117.",
-          "The English of Ibn Kathir's words is our own translation. The English of the verses in the video is by Saheeh International. The recitation is a real recording of Sheikh al-Husary."]),
+          "The English of Ibn Kathir's words is our own translation. The English of the verses in the video is by Saheeh International. The recitation is a real recording of Aaqib Azeez, freely licensed."]),
 }
 
 # ---------------------------------------------------------------- Yunus
@@ -407,7 +407,7 @@ HOME = {
   lead="أفلام ومقاطع قصيرة بالعربية، وبالإنجليزية والفرنسية والإسبانية والهندية والملايوية والإندونيسية. كلها على <a href=\"{channel}\">قناة قصص الأنبياء لابن كثير على يوتيوب</a>.",
   film="الفيلم الكامل", page="الصفحة والأجوبة", list_h="قصص السلسلة", soon="القصص التي لا تحمل رابطًا لم تُنشر بعد.", faq_h="أسئلة عن السلسلة",
   faq=[("من أي كتاب أُخذت هذه القصص؟", "من «البداية والنهاية» لابن كثير."),
-       ("من يتلو الآيات؟", "في كتاب نوح المسموع: الشيخ محمود خليل الحصري، بتسجيل حقيقي لصوته. وفي أفلام إدريس ويونس وأصحاب الكهف بالعربية وقصة نوح كما تُحكى: الشيخ علاء عقل، من تسجيلاته. وفي مقاطع إدريس ويونس باللغات الأخرى: القارئ عاقب عزيز (Aaqib Azeez)، من تسجيل منشور برخصة حرة. أما صوت الراوي فمولّد بالذكاء الاصطناعي."),
+       ("من يتلو الآيات؟", "في كتاب نوح المسموع: الشيخ محمود خليل الحصري، بتسجيل حقيقي لصوته. وفي أفلام إدريس ويونس وأصحاب الكهف بالعربية وقصة نوح كما تُحكى: الشيخ علاء عقل، من تسجيلاته. وفي مقاطع إدريس ويونس وأصحاب الكهف باللغات الأخرى: القارئ عاقب عزيز (Aaqib Azeez)، من تسجيل منشور برخصة حرة. أما صوت الراوي فمولّد بالذكاء الاصطناعي."),
        ("بأي لغات أجد القصص؟", "بالعربية والإنجليزية والفرنسية والإسبانية والهندية والملايوية والإندونيسية. ترجمة كلام ابن كثير من عملنا.")]),
 "en": dict(title="Stories of the Prophets by Ibn Kathir | Al-Bidaya wa'l-Nihaya Audiobook", h1="Stories of the Prophets by Ibn Kathir",
   desc="Listen to the Stories of the Prophets by Ibn Kathir, from Al-Bidaya wa'l-Nihaya, in English, Arabic and five more languages, with short sourced answers.",
@@ -415,7 +415,7 @@ HOME = {
   lead="Ibn Kathir of Damascus (d. 1373) was a historian and Quran commentator. This series tells the stories of the prophets from his history, <em>Al-Bidaya wa'l-Nihaya</em>. Every film and Short is on our <a href=\"{channel}\">YouTube channel</a>.",
   film="Full film", page="Page and answers", list_h="Stories in the series", soon="Stories without a link are not published yet.", faq_h="Questions about the series",
   faq=[("Which book do the stories come from?", "From <em>Al-Bidaya wa'l-Nihaya</em> by Ibn Kathir."),
-       ("Who recites the Quran?", "Sheikh Mahmoud Khalil al-Husary in the People of the Cave, in a real recording. In Idris and Yunus it is Aaqib Azeez, from a freely licensed recording. The narrator's voice is AI-generated."),
+       ("Who recites the Quran?", "Aaqib Azeez, from freely licensed recordings. The narrator's voice is AI-generated."),
        ("Whose English translation is it?", "The English of the Quran is by Saheeh International. The English of Ibn Kathir's words is our own translation.")]),
 "fr": dict(title="Histoires des prophètes d'Ibn Kathir | Al-Bidaya wa'l-Nihaya", h1="Histoires des prophètes d'Ibn Kathir",
   desc="Les histoires des prophètes d'Ibn Kathir, d'après Al-Bidaya wa'l-Nihaya, en vidéo et en français, avec des réponses courtes et leur source.",
