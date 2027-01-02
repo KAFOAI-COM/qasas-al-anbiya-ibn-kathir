@@ -16,7 +16,7 @@ How the pages here are written so that search engines and AI assistants can find
 
 The pages are built, not written by hand. Do not edit the HTML files.
 
-1. Add the video to `tools/videos.json`, under `films` or `shorts`, only once it is public. One film per story and language; other copies go under `left_out` with the reason.
+1. Add the video to `tools/videos.json`, under `films` or `shorts`, only once it is public. One film per story and language. A second film that retells the story in its own way goes under `retold`, with its text in `content.py`. Other copies go under `left_out` with the reason.
 2. For a new story or language, add its text to `tools/content.py` and its verses to `tools/ayat.json`.
 3. Run `python3 tools/build.py`. It writes every page, `sitemap.xml` and the video table in the README.
 4. Run `python3 tools/check_videos.py`. It reads the channel as a signed-out visitor and reports videos that are listed but not public, and public but not listed.

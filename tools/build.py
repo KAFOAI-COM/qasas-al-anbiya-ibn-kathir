@@ -20,6 +20,7 @@ DATA = json.loads((ROOT / "tools/videos.json").read_text(encoding="utf-8"))
 AYAT = json.loads((ROOT / "tools/ayat.json").read_text(encoding="utf-8"))
 CHANNEL = DATA["channel"]
 FILMS = {(f["story"], f["lang"]): f for f in DATA["films"]}
+RETOLD = {(f["story"], f["lang"]): f for f in DATA.get("retold", [])}  # a second film that retells the story
 LOCALE = {"ar": "ar_AR", "en": "en_US", "fr": "fr_FR", "es": "es_ES", "hi": "hi_IN", "ms": "ms_MY", "id": "id_ID"}
 PUBLISHER = {"@type": "Organization", "name": "قصص الأنبياء لابن كثير", "url": CHANNEL}
 BOOK = {"@type": "Book", "name": "البداية والنهاية", "alternateName": "Al-Bidaya wa'l-Nihaya", "inLanguage": "ar",
@@ -97,6 +98,16 @@ def short_list(items):
     return "\n".join(f'      <li><a href="https://www.youtube.com/shorts/{s["id"]}">{escape(label(s), quote=False)}</a></li>' for s in items)
 
 
+def video_object(film, desc, lang):
+    return {"@type": "VideoObject", "name": film["title"], "description": desc, "inLanguage": lang,
+            "thumbnailUrl": f"https://i.ytimg.com/vi/{film['id']}/hqdefault.jpg", "uploadDate": film["uploaded"], "duration": film["duration"],
+            "embedUrl": f"https://www.youtube.com/embed/{film['id']}", "url": watch(film["id"]), "isBasedOn": BOOK, "publisher": PUBLISHER}
+
+
+def chapter_list(film, chapters):
+    return "\n".join(f'      <li><a href="{watch(film["id"], t)}">{c}</a></li>' for t, c in chapters)
+
+
 def story_page(story, lang):
     p, ui = PAGES[story][lang], UI[lang]
     film, clips = FILMS.get((story, lang)), shorts(story, lang)
@@ -106,9 +117,10 @@ def story_page(story, lang):
         {"@type": "ListItem", "position": 2, "name": p["crumb"], "item": BASE + path(lang, story)}]}
     graph = [crumbs]
     if film:
-        graph.insert(0, {"@type": "VideoObject", "name": film["title"], "description": p["desc"], "inLanguage": lang,
-                         "thumbnailUrl": f"https://i.ytimg.com/vi/{film['id']}/hqdefault.jpg", "uploadDate": film["uploaded"], "duration": film["duration"],
-                         "embedUrl": f"https://www.youtube.com/embed/{film['id']}", "url": watch(film["id"]), "isBasedOn": BOOK, "publisher": PUBLISHER})
+        graph.insert(0, video_object(film, p["desc"], lang))
+    retold = RETOLD.get((story, lang))
+    if retold:
+        graph.insert(-1, video_object(retold, p["retold"]["intro"], lang))
     out = head(lang, story, p["title"], p["desc"], main["id"], {"@context": "https://schema.org", "@graph": graph})
     name = p["h1"] if film else label(main)
     out += f"""  <p class="series"><a href="./">{escape(ui['series'], quote=False)}</a></p>
@@ -117,7 +129,22 @@ def story_page(story, lang):
 
   <div class="player{'' if film else ' upright'}"><iframe src="https://www.youtube.com/embed/{main['id']}" title="{escape(name)}" allowfullscreen loading="lazy"></iframe></div>
   <p class="credit"><a href="{watch(main['id'])}">{ui['watch']}</a> · <a href="https://www.youtube.com/playlist?list={DATA['playlists'][story]}">{ui['playlist']}</a></p>
-
+"""
+    if retold:
+        r = p["retold"]
+        out += f"""
+  <section>
+    <h2>{r['h']}</h2>
+    <p>{r['intro']}</p>
+    <div class="player"><iframe src="https://www.youtube.com/embed/{retold['id']}" title="{escape(retold['title'])}" allowfullscreen loading="lazy"></iframe></div>
+    <p class="credit"><a href="{watch(retold['id'])}">{ui['watch']}</a></p>
+    <ul>
+{chapter_list(retold, r['chapters'])}
+    </ul>
+    <p class="credit">{r['source']}</p>
+  </section>
+"""
+    out += f"""
   <section>
     <h2>{p['qh']}</h2>
 """
@@ -127,7 +154,7 @@ def story_page(story, lang):
     if clips:
         out += f'\n  <section>\n    <h2>{ui["shorts"]}</h2>\n    <ul>\n{short_list(clips)}\n    </ul>\n  </section>\n'
     if film and p.get("chapters"):
-        rows = "\n".join(f'      <li><a href="{watch(film["id"], t)}">{c}</a></li>' for t, c in p["chapters"])
+        rows = chapter_list(film, p["chapters"])
         out += f'\n  <section>\n    <h2>{ui["chapters"]}</h2>\n    <ul>\n{rows}\n    </ul>\n  </section>\n'
     out += f'\n  <section>\n    <h2>{ui["verses"]}</h2>\n'
     for a, r in zip(AYAT[story], p["refs"], strict=True):
@@ -164,6 +191,8 @@ def home_page(lang):
     for s in have:
         film = FILMS.get((s, lang))
         links = [f'<a href="{path("ar", s)}">{h["page"]}</a>'] + ([f'<a href="{watch(film["id"])}">{h["film"]}</a>'] if film else [])
+        if (s, lang) in RETOLD:
+            links.append(f'<a href="{watch(RETOLD[s, lang]["id"])}">{PAGES[s][lang]["retold"]["film"]}</a>')
         links.append(f'<a href="https://www.youtube.com/playlist?list={DATA["playlists"][s]}">{ui["playlist"]}</a>')
         out += f'    <h3><a href="{path("ar", s)}">{PAGES[s][lang]["name"]}</a></h3>\n    <p>{" · ".join(links)}</p>\n'
         if shorts(s, lang):
@@ -220,13 +249,15 @@ def main():
             c = [f"[Page]({BASE + path(l, s)})"] if has_page(s, l) else []
             if (s, l) in FILMS:
                 c.append(f"[Film](https://youtu.be/{FILMS[s, l]['id']})")
+            if (s, l) in RETOLD:
+                c.append(f"[Story film](https://youtu.be/{RETOLD[s, l]['id']})")
             if shorts(s, l):
                 c.append("Shorts " + " ".join(f"[{i}](https://www.youtube.com/shorts/{v['id']})" for i, v in enumerate(shorts(s, l), 1)))
             cells.append(" · ".join(c))
         rows += f"| [{PAGES[s]['ar']['crumb']} / {PAGES[s]['en']['crumb']}](https://www.youtube.com/playlist?list={DATA['playlists'][s]}) | " + " | ".join(cells) + " |\n"
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     write("README.md", re.sub(r"(<!-- videos -->\n).*?(<!-- /videos -->)", lambda m: m[1] + rows + m[2], readme, flags=re.S))
-    print(f"{count} pages, {len(DATA['films'])} films, {len(DATA['shorts'])} Shorts")
+    print(f"{count} pages, {len(FILMS) + len(RETOLD)} films, {len(DATA['shorts'])} Shorts")
 
 
 if __name__ == "__main__":

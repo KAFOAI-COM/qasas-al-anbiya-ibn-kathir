@@ -6,6 +6,7 @@
   "ashab-alkahf": "PLM2-ZMIzu8nQ"
  },
  "films": [
+  {"story": "idris", "lang": "ar", "id": "pIRTyBtAg0w", "title": "إلى أين رفع الله إدريس عليه السلام؟ القصة كاملة | قصص الأنبياء لابن كثير", "uploaded": "2027-01-02T01:19:44+00:00", "duration": "PT6M9S"},
   {"story": "idris", "lang": "en", "id": "fPEPxZ8YVjc", "title": "Prophet Idris: Where Did Allah Raise Him? | Stories of the Prophets by Ibn Kathir", "uploaded": "2026-12-31T17:16:00+00:00", "duration": "PT6M26S"},
   {"story": "idris", "lang": "fr", "id": "ckX2-WEyr0c", "title": "Le prophète Idris : où Allah l'a-t-Il élevé ? | Histoires des prophètes, Ibn Kathir", "uploaded": "2026-12-31T17:16:00+00:00", "duration": "PT6M34S"},
   {"story": "idris", "lang": "es", "id": "ppc3eGAPtKg", "title": "Idris: el sastre del cielo y su lugar en la historia islámica", "uploaded": "2026-12-31T17:16:00+00:00", "duration": "PT6M44S"},
@@ -15,6 +16,9 @@
   {"story": "nuh", "lang": "ar", "id": "gPjaC6N1myA", "title": "ماذا حدث لابن نوح؟ أسرار غرق القوم في الطوفان | قصة الأنبياء", "uploaded": "2026-12-31T13:29:55+00:00", "duration": "PT2H34M17S"},
   {"story": "ashab-alkahf", "lang": "ar", "id": "1EF-qpHDyl0", "title": "قصة أصحاب الكهف من البداية والنهاية لابن كثير | كتاب مسموع", "uploaded": "2026-12-31T12:06:32+00:00", "duration": "PT37M57S"},
   {"story": "ashab-alkahf", "lang": "en", "id": "qo6HPS2J0xA", "title": "Why Did They Run? The Secret Journey of the Companions of the Cave", "uploaded": "2026-12-31T12:07:36+00:00", "duration": "PT39M45S"}
+ ],
+ "retold": [
+  {"story": "nuh", "lang": "ar", "id": "c0xC2h80zeQ", "title": "من ركب السفينة؟ قصة نوح عليه السلام والطوفان | قصص الأنبياء", "uploaded": "2027-01-02T01:11:06+00:00", "duration": "PT17M40S"}
  ],
  "shorts": [
   {"story": "idris", "lang": "ar", "topic": "pen", "id": "nUAUaPmC44w", "title": "من أول من خطّ بالقلم؟ | قصص الأنبياء لابن كثير"},
