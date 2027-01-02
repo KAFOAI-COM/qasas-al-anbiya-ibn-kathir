@@ -2,6 +2,7 @@
  "channel": "https://www.youtube.com/@qasasibnkathir",
  "facebook": "https://www.facebook.com/profile.php?id=61598065747900",
  "playlists": {"idris": "PLFTSU6s9evwg", "nuh": "PLFmroYskAxXg", "yunus": "PLUi5iILS5k2I", "ashab-alkahf": "PLM2-ZMIzu8nQ"},
+ "language_playlists": {"ar": "PLdIYvKlKR0ps", "en": "PLHrOrJnJVdWw", "fr": "PLMgywFQJHyLI", "es": "PLGI66MHQDQO0", "hi": "PLNkWgIGL32UI", "ms": "PLDRJSEHfmW60", "id": "PLZvhKYX44S_0"},
  "films": [
   {"story": "idris", "lang": "ar", "id": "pIRTyBtAg0w", "title": "إلى أين رفع الله إدريس عليه السلام؟ القصة كاملة | قصص الأنبياء لابن كثير", "uploaded": "2027-01-02T01:19:44+00:00", "duration": "PT6M9S"},
   {"story": "idris", "lang": "en", "id": "fPEPxZ8YVjc", "title": "Prophet Idris: Where Did Allah Raise Him? | Stories of the Prophets by Ibn Kathir", "uploaded": "2026-12-31T17:16:00+00:00", "duration": "PT6M26S"},

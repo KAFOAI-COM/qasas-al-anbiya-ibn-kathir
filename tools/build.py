@@ -99,6 +99,10 @@ def short_list(items):
     return "\n".join(f'      <li><a href="https://www.youtube.com/shorts/{s["id"]}">{escape(label(s), quote=False)}</a></li>' for s in items)
 
 
+def language_playlist(lang):
+    return f'<a href="https://www.youtube.com/playlist?list={DATA["language_playlists"][lang]}">{UI[lang]["language_playlist"]}</a>'
+
+
 def video_object(film, desc, lang):
     return {"@type": "VideoObject", "name": film["title"], "description": desc, "inLanguage": lang,
             "thumbnailUrl": f"https://i.ytimg.com/vi/{film['id']}/hqdefault.jpg", "uploadDate": film["uploaded"], "duration": film["duration"],
@@ -166,7 +170,7 @@ def story_page(story, lang):
     out += "".join(f"    <p>{s}</p>\n" for s in (p["source"] if film else p.get("source_no_film", p["source"])) + [ui["ai"]])
     return out + f"""  </section>
 
-  <footer><a href="./">{ui['all']}</a> · <a href="{CHANNEL}">{ui['channel']}</a> · <a href="{FACEBOOK}">Facebook</a></footer>
+  <footer><a href="./">{ui['all']}</a> · {language_playlist(lang)} · <a href="{CHANNEL}">{ui['channel']}</a> · <a href="{FACEBOOK}">Facebook</a></footer>
 </main>
 </body>
 </html>
@@ -188,6 +192,7 @@ def home_page(lang):
   <section>
     <h2>{h['lead_h']}</h2>
     <p>{h['lead'].format(channel=CHANNEL)}</p>
+    <p>{language_playlist(lang)}</p>
 """
     for s in have:
         film = FILMS.get((s, lang))
@@ -208,7 +213,7 @@ def home_page(lang):
     out += f'\n  <section>\n    <h2>{h["faq_h"]}</h2>\n' + "".join(f"    <h3>{q}</h3>\n    <p>{a}</p>\n" for q, a in h["faq"])
     return out + f"""  </section>
 
-  <footer><a href="{CHANNEL}">{ui['channel']}</a> · <a href="{FACEBOOK}">Facebook</a></footer>
+  <footer>{language_playlist(lang)} · <a href="{CHANNEL}">{ui['channel']}</a> · <a href="{FACEBOOK}">Facebook</a></footer>
 </main>
 </body>
 </html>
